@@ -126,7 +126,7 @@ The system is designed as a **Data Engineering + Machine Learning mini-project**
 
 ## 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/airline-management-system.git
+git clone <repo-url>
 Navigate to the project directory
 cd airline-management-system
 
@@ -167,11 +167,12 @@ PDF report export
 User authentication
 Live airline API integration
 
-## 🧑‍💻 Author
+## Team Members
 
-Siddhi Agarwal
-B.Tech Computer Science & Engineering
-MIT World Peace University
+* Shravani Shinde
+* Siddhi Agrawal
+* Sudhanshu Shinde
+* Harshad Londhe
 
 ## 📄 License
 This project is developed for educational and analytical purposes.
